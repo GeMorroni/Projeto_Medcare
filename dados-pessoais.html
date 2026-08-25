@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Dados Pessoais - MedCare</title>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>MedCare</h1>
+
+        <p>Complete seu cadastro</p>
+
+    </header>
+
+
+    <main>
+
+        <section>
+
+            <h2>Dados pessoais</h2>
+
+            <p>
+                Agora precisamos de algumas informações para completar seu cadastro.
+            </p>
+
+
+            <form id="formDadosPessoais">
+
+
+                <!-- CPF -->
+
+                <div>
+
+                    <label for="cpf">
+                        CPF
+                    </label>
+
+                    <input
+                        type="text"
+                        id="cpf"
+                        name="cpf"
+                        placeholder="000.000.000-00"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Data de nascimento -->
+
+                <div>
+
+                    <label for="data-nascimento">
+                        Data de nascimento
+                    </label>
+
+                    <input
+                        type="date"
+                        id="data-nascimento"
+                        name="data-nascimento"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Sexo -->
+
+                <div>
+
+                    <label for="sexo">
+                        Sexo
+                    </label>
+
+                    <select
+                        id="sexo"
+                        name="sexo"
+                        required
+                    >
+
+                        <option value="">
+                            Selecione
+                        </option>
+
+                        <option value="M">
+                            Masculino
+                        </option>
+
+                        <option value="F">
+                            Feminino
+                        </option>
+
+                        <option value="O">
+                            Outro
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Telefone -->
+
+                <div>
+
+                    <label for="telefone">
+                        Telefone
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        placeholder="(00) 00000-0000"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit">
+                    Continuar
+                </button>
+
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 MedCare
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

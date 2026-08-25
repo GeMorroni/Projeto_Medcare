@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Dados do Paciente - MedCare</title>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>MedCare</h1>
+
+        <p>Informações do paciente</p>
+
+    </header>
+
+
+    <main>
+
+        <section>
+
+            <h2>Dados do paciente</h2>
+
+            <p>
+                Precisamos de algumas informações para configurar
+                o monitoramento.
+            </p>
+
+
+            <form id="formPaciente">
+
+
+                <fieldset>
+
+                    <legend>Possui um responsável?</legend>
+
+                    <div>
+
+                        <input
+                            type="radio"
+                            id="possui-responsavel"
+                            name="possui_responsavel"
+                            value="sim"
+                            required
+                        >
+
+                        <label for="possui-responsavel">
+                            Sim
+                        </label>
+
+                    </div>
+
+
+                    <div>
+
+                        <input
+                            type="radio"
+                            id="sem-responsavel"
+                            name="possui_responsavel"
+                            value="nao"
+                        >
+
+                        <label for="sem-responsavel">
+                            Não
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+
+                <div id="campo-responsavel">
+
+                    <label for="responsavel">
+                        Responsável
+                    </label>
+
+                    <input
+                        type="text"
+                        id="responsavel"
+                        name="responsavel"
+                        placeholder="Nome do responsável"
+                    >
+                </div>
+
+
+                <button type="submit">
+                    Finalizar cadastro
+                </button>
+
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 MedCare
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

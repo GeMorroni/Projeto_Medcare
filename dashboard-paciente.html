@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="css/style.css">
+
+        <title>Meu Monitoramento - MedCare</title>
+    </head>
+
+    <body>
+
+        <header>
+
+            <div>
+                <h1>MedCare</h1>
+                <p>Meu Monitoramento</p>
+            </div>
+
+            <nav>
+                <a href="#">Início</a>
+                <a href="#">Medições</a>
+                <a href="#">Medicamentos</a>
+                <a href="#">Lembretes</a>
+                <a href="#">Sair</a>
+            </nav>
+
+        </header>
+
+
+        <main>
+
+            <!-- Saudação -->
+
+            <section>
+
+                <h2>Olá, João!</h2>
+
+                <p>
+                    Acompanhe seus sinais vitais e cuide da sua saúde.
+                </p>
+
+            </section>
+
+
+            <!-- Status do paciente -->
+
+            <section>
+
+                <h2>Status atual</h2>
+
+                <div>
+
+                    <p>Monitoramento</p>
+
+                    <strong>Normal</strong>
+
+                </div>
+
+            </section>
+
+
+                <!-- Sinais vitais -->
+
+            <section>
+
+                <h2>Últimos sinais vitais</h2>
+
+                <div class="cartoes-sinais">
+
+                <div class="cartao-sinal">
+                    <h3>Pressão arterial</h3>
+                    <p class="valor-sinal">120/80</p>
+                    <p>mmHg</p>
+                    <p class="ultima-medicao">
+                        Última medição: 08/08/2026
+                    </p>
+                </div>
+
+                <div class="cartao-sinal">
+                    <h3>Saturação de oxigênio</h3>
+                    <p class="valor-sinal">98%</p>
+                    <p>SpO₂</p>
+                    <p class="ultima-medicao">
+                        Última medição: 08/08/2026
+                    </p>
+                </div>
+
+                <div class="cartao-sinal">
+                    <h3>Glicemia</h3>
+                    <p class="valor-sinal">95</p>
+                    <p>mg/dL</p>
+                    <p class="ultima-medicao">
+                        Última medição: 08/08/2026
+                    </p>
+                </div>
+
+                <div class="cartao-sinal">
+                    <h3>Frequência cardíaca</h3>
+                    <p class="valor-sinal">72</p>
+                    <p>bpm</p>
+                    <p class="ultima-medicao">
+                        Última medição: 08/08/2026
+                    </p>
+                </div>
+
+                </div>
+
+            </section>
+
+            <!-- Gráficos -->
+
+            <section>
+
+                <h2>Meu histórico</h2>
+
+                <p>
+                    Acompanhe a evolução dos seus sinais vitais.
+                </p>
+
+                <div class="botoes-grafico">
+
+                    <button onclick="mostrarGrafico('pressao')">
+                        Pressão
+                    </button>
+
+                    <button onclick="mostrarGrafico('saturacao')">
+                        Saturação
+                    </button>
+
+                    <button onclick="mostrarGrafico('glicemia')">
+                        Glicemia
+                    </button>
+
+                    <button onclick="mostrarGrafico('frequencia')">
+                        Frequência cardíaca
+                    </button>
+
+                </div>
+
+                <div id="grafico-medicoes">
+                    <canvas id="graficoMensal"></canvas>
+                </div>
+
+            </section>
+
+            <!-- Medicamentos -->
+
+            <section>
+
+                <h2>Meus medicamentos</h2>
+
+                <div>
+
+                    <h3>Losartana</h3>
+
+                    <p>
+                        Dose: 50 mg
+                    </p>
+
+                    <p>
+                        Horário: 08:00
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Metformina</h3>
+
+                    <p>
+                        Dose: 500 mg
+                    </p>
+
+                    <p>
+                        Horário: 20:00
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Lembretes -->
+
+            <section>
+
+                <h2>Próximos lembretes</h2>
+
+                <ul>
+
+                    <li>
+                        Medir pressão arterial - 10:00
+                    </li>
+
+                    <li>
+                        Tomar Losartana - 08:00
+                    </li>
+
+                    <li>
+                        Tomar Metformina - 20:00
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- Alertas -->
+
+            <section>
+
+                <h2>Últimos alertas</h2>
+
+                <p>
+                    Nenhum alerta pendente.
+                </p>
+
+            </section>
+
+        </main>
+
+
+        <footer>
+
+            <p>
+                &copy; 2026 MedCare
+            </p>
+
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="script.js"></script>
+
+    </body>
+
+</html>
+

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Vincular Responsável - MedCare</title>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>MedCare</h1>
+
+        <p>Vincule um responsável</p>
+
+    </header>
+
+
+    <main>
+
+        <section>
+
+            <h2>Responsável</h2>
+
+            <p>
+                Informe os dados da pessoa que será responsável
+                pelo seu acompanhamento.
+            </p>
+
+
+            <form id="formVincularResponsavel">
+
+                <div>
+
+                    <label for="cpf-responsavel">
+                        CPF do responsável
+                    </label>
+
+                    <input
+                        type="text"
+                        id="cpf-responsavel"
+                        name="cpf-responsavel"
+                        placeholder="000.000.000-00"
+                        required
+                    >
+
+                </div>
+
+
+                <div>
+
+                    <label for="nome-responsavel">
+                        Nome completo do responsável
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nome-responsavel"
+                        name="nome-responsavel"
+                        placeholder="Digite o nome completo"
+                        required
+                    >
+
+                </div>
+
+
+                <div>
+
+                    <label for="telefone-responsavel">
+                        Telefone do responsável
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefone-responsavel"
+                        name="telefone-responsavel"
+                        placeholder="(00) 00000-0000"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit">
+                    Vincular responsável
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 MedCare
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

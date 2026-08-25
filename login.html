@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="css/style.css">
+   
+        <title>Login - MedCare</title>
+    </head> 
+    <body> 
+        <header> 
+            <h1>MedCare</h1> 
+            <p>Monitoramento e cuidado para sua saúde</p> 
+        </header> 
+        
+        <main> 
+            <section> 
+                <h2>Entrar</h2> 
+
+               <form action="login.php" method="POST">
+
+                    <div>
+
+                    <label for="email">
+                        E-mail
+                    </label>
+
+                    <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                    >
+
+                    </div>
+
+
+                    <div>
+
+                    <label for="senha">
+                    Senha
+                    </label>
+
+                    <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    placeholder="Digite sua senha"
+                    required
+                    >
+
+                    </div>
+
+
+                    <button type="submit">
+                        Entrar
+                    </button>
+
+                </form>
+                <p> 
+                    <a href="esqueci-senha.html">Esqueci minha senha</a> 
+                </p> 
+                <p> Ainda não possui cadastro? 
+                    <a href="cadastro.html">Cadastre-se</a> 
+                </p> 
+            </section> 
+        </main> 
+        
+        <footer> 
+            <p>&copy; 2026 MedCare</p> 
+        </footer>  
+        
+    </body> 
+</html>
+
